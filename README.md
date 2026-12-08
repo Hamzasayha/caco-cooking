@@ -27,3 +27,6 @@ flutter pub get
 flutter run
 ```
 
+## License
+
+The source code is available under the [MIT License](LICENSE). Recipe photos are from [TheMealDB](https://www.themealdb.com/) and are subject to their own terms.
